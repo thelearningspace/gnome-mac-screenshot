@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.mac-screenshot" path="/org/gnome/shell/extensions/mac-screenshot/">
+    <key name="area-to-desktop" type="as">
+      <default>['&lt;Control&gt;&lt;Super&gt;4']</default>
+      <summary>Select an area and save it to the Desktop</summary>
+    </key>
+    <key name="area-to-clipboard" type="as">
+      <default>['&lt;Control&gt;&lt;Super&gt;&lt;Shift&gt;4']</default>
+      <summary>Select an area and copy it to the clipboard only</summary>
+    </key>
+  </schema>
+</schemalist>

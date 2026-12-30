@@ -1,0 +1,8 @@
+{
+  "uuid": "mac-screenshot@local",
+  "name": "Mac-style Screenshots",
+  "description": "Ctrl+Super+4 saves a selected area to the Desktop. Ctrl+Super+Shift+4 copies it to the clipboard only.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.mac-screenshot",
+  "version": 1
+}
