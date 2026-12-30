@@ -38,3 +38,7 @@ gsettings set org.gnome.shell.extensions.dash-to-dock app-ctrl-hotkey-4 "[]"
 ```
 
 The second command is only needed with Ubuntu Dock or Dash to Dock. To undo either one, use `gsettings reset` with the same schema and key, without the `"[]"`.
+
+## License
+
+Copyright (C) 2026 thelearningspace. Licensed under the GNU General Public License, version 2 or (at your option) any later version (GPL-2.0-or-later). See [LICENSE](LICENSE).
